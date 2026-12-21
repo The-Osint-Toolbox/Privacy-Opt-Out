@@ -28,6 +28,7 @@
      <li><a href="https://consciousdigital.org/">Conscious Digital</a></li>
      <li><a href="https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List">Data Broker Opt-Out List</a></li>
      <li><a href="https://databrokerswatch.org/">Data Broker Watch</a></li>
+     <li><a href="https://databrokers.dev/">F*ck Data Brokers (open-source opt-out request tool)</a></li>
      <li><a href="https://www.familysearch.org/en/help/helpcenter/article/can-i-request-to-remove-the-name-of-a-living-person-from-historical-records">Family Search</a></li>
      <li><a href="https://www.fastpeoplesearch.com/removal">Fast People Search</a></li>
      <li><a href="https://firewallsdontstopdragons.com/osint-reconnaissance/">Firewalls Don't Stop Dragons</a></li>
