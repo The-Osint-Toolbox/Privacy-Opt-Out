@@ -14,6 +14,7 @@
         <li><a href="https://firewallsdontstopdragons.com/osint-reconnaissance/">Data Removal Part I</a></li>
         <li><a href="https://firewallsdontstopdragons.com/osint-remediation/">Data Removal Part II</a></li>
         <li><a href="https://firewallsdontstopdragons.com/osint-final-steps/">Data Removal Part III</a></li>
+        <li><a href="https://www.priviy.com/en/blog/how-to-remove-personal-information-from-bing">Removing personal information from Bing (Report a Concern form, EU form, source page)</a></li>
     </ul>
    <br></br>
     <table>
